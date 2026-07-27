@@ -1,0 +1,10 @@
+langchain-google-genai
+langchain-groq
+langchain
+langchain-community
+langchain-text-splitters
+dotenv
+pypdf
+langchain-huggingface
+sentence-transformers
+streamlit
